@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repel privacy policy</title>
+<style>
+:root{color-scheme:light dark}
+body{font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:38rem;margin:0 auto;padding:3rem 1.25rem;background:Canvas;color:CanvasText}
+h1{font-size:1.6rem;line-height:1.2;margin:0 0 1rem}
+h2{font-size:1.2rem;line-height:1.3;margin:2.25rem 0 .75rem}
+a{color:LinkText;overflow-wrap:anywhere}
+p,ul{margin:0 0 1rem}
+ul{padding-left:1.25rem}
+li{margin:0 0 .5rem}
+code{font-size:.9em;overflow-wrap:anywhere}
+.t{overflow-x:auto;margin:0 0 1rem}
+table{border-collapse:collapse;font-size:.92rem;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:.5rem .6rem;border-top:1px solid color-mix(in srgb,CanvasText 18%,transparent)}
+th{border-top:0}
+@media (max-width:34rem){
+table,tbody,tr,td{display:block}
+tr:first-child{display:none}
+tr{border-top:1px solid color-mix(in srgb,CanvasText 18%,transparent);padding:.6rem 0}
+td{border:0;padding:.15rem 0}
+td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:600;opacity:1;color:color-mix(in srgb,CanvasText 65%,Canvas)}
+}
+</style>
+</head>
+<body>
+<h1>Repel privacy policy</h1>
+<p><strong>Effective date:</strong> 16 December 2026</p>
+<p><strong>App:</strong> Repel, a self-control app. On Android it is a launcher (package <code>com.repel</code>). On iPhone it is the app <code>com.repel.ios</code>.</p>
+<p>The sections below, up to "On iPhone", describe the Android app. The iPhone app works differently and has its own section.</p>
+<p><strong>Contact:</strong> <a href="mailto:repeltesting@gmail.com">repeltesting@gmail.com</a></p>
+<p>This policy is for people testing Repel. It says what Repel reads, what stays on your phone, and what leaves it. It is not legal advice.</p>
+<h2>The short version</h2>
+<ul>
+<li>Repel has no account, no sign-in and no analytics.</li>
+<li>Repel has no advertising code.</li>
+<li>Repel does not use cloud AI. Its assistant runs on your phone.</li>
+<li>Your rules, plans, dreams, people and usage stay on your phone.</li>
+<li>A few things do use the internet. They are listed below, in full.</li>
+</ul>
+<h2>What Repel reads on your phone</h2>
+<p>Repel needs Android's Accessibility permission to work. With it, Repel can see:</p>
+<ul>
+<li><strong>Which app is on your screen.</strong> This is how Repel knows when a limit applies.</li>
+<li><strong>Screen element names in a few apps.</strong> In apps Repel has built support for, it reads element IDs and class names, so it can tell a feed from a chat. It does this to remove or block feeds.</li>
+<li><strong>Some on-screen text, in memory only.</strong> Repel reads the address bar in your browser so it can check the site. In a few apps it reads short labels, such as "r/" community names, so it can spot adult labels. Repel does not save this text.</li>
+<li><strong>Settings and Brave screens (sideload builds only).</strong> When the protection lock is on, Repel reads the text of Android Settings and Brave screens. It does this to stop you turning protection off. Builds from Google Play do not include this.</li>
+<li><strong>Screenshots, for adult-content checks.</strong> Repel takes a screenshot of the window on your screen and checks it on your phone. It shrinks the picture, checks it and throws it away. It never stores the picture and never sends it anywhere. This needs Android 14 or later.</li>
+</ul>
+<p>Repel also reads:</p>
+<ul>
+<li><strong>Your calendar (if you allow it).</strong> It reads event times to plan your day and protect your meetings. It reads only. It does not change your calendar.</li>
+<li><strong>Notification previews (if you allow it).</strong> Repel can read message notifications to count them and show a short preview. It does this on your phone. It keeps previews only briefly.</li>
+<li><strong>Your location (if you allow it).</strong> Repel uses it for weather and for place rules. Places stay on your phone. The weather part is explained in the table below.</li>
+<li><strong>Your location in the background (sideload builds only, if you allow it).</strong> Repel uses it for place rules and the Wi-Fi trigger, so a rule can start when you arrive somewhere. Places stay on your phone. Builds from Google Play will not ask for this in the Google Play version of Repel.</li>
+<li><strong>Which apps are installed.</strong> Repel reads the list of apps on your phone to show them and to block the ones you choose. The list never leaves your phone.</li>
+<li><strong>Your camera.</strong> Repel uses it only to scan the pairing code for your laptop. It keeps no photos.</li>
+<li><strong>Wi-Fi and Bluetooth names (if you use those triggers).</strong> They stay on your phone.</li>
+</ul>
+<h2>What leaves your phone</h2>
+<div class="t"><table>
+<tr><th>What</th><th>Where it goes</th><th>Why</th></tr>
+<tr><td data-l="What">Your rounded location</td><td data-l="Where it goes">Open-Meteo (api.open-meteo.com)</td><td data-l="Why">To show the weather. Repel rounds the position to two decimals, about 1 km. Open-Meteo also sees your IP address.</td></tr>
+<tr><td data-l="What">The on-device model file (about 640 MB, optional)</td><td data-l="Where it goes">Downloaded from Hugging Face</td><td data-l="Why">To run Repel's assistant on your phone. Repel sends no prompts. It checks the file against a fixed SHA-256 fingerprint and refuses anything that does not match.</td></tr>
+<tr><td data-l="What">Filter lists</td><td data-l="Where it goes">Downloaded from GitHub (raw.githubusercontent.com), EasyList (easylist.to) and jsDelivr (cdn.jsdelivr.net)</td><td data-l="Why">To block ads, distracting parts of sites, and adult sites in Repel's browser. Repel sends nothing about you.</td></tr>
+<tr><td data-l="What">A service-status file</td><td data-l="Where it goes">Downloaded from <code><a href="https://repel-ui.github.io/messaging-status.json">https://repel-ui.github.io/messaging-status.json</a></code></td><td data-l="Why">To learn whether a messaging feature has been paused. See the note below.</td></tr>
+<tr><td data-l="What">Web pages you open in Repel's browser</td><td data-l="Where it goes">The sites you visit</td><td data-l="Why">A browser sends normal web requests. The sites you visit get your address, searches and cookies, as in any browser. Their own policies apply.</td></tr>
+</table></div>
+<p>When Repel downloads something, the provider can see normal network details, such as your IP address and the time. Repel adds no account, ID or personal data to these requests.</p>
+<p><strong>Service-status file.</strong> Sideload builds can fetch this file. The request is a plain GET with no ID, no account and no data about you. It runs when you open the Social messages page, and about once a day in the background. In a build where no messaging service is included, that page is hidden and the background check is switched off, so the file is not fetched.</p>
+<p><strong>Messaging web clients.</strong> Some builds of Repel can open services such as Instagram or Facebook inside Repel. These are included only in builds that list them as shipped, and they are off in the test builds we send to friends. When you use one, you are using that service's own website. Its policy applies to what you do there. Builds from Google Play do not include these.</p>
+<p><strong>X Chat.</strong> Code for X Chat exists in Repel, but it is not active in any build that is shipped. This policy will be updated before it is.</p>
+<p><strong>Reports.</strong> Repel does not send crash reports or usage reports. See "The phone diary" below.</p>
+<h2>Laptop pairing</h2>
+<p>If you pair Repel with the Repel laptop app, your phone and laptop talk to each other directly over your local Wi-Fi network. Pairing uses a code you scan, and the link is encrypted. Both devices must be on the same network. This traffic never goes through the internet or any Repel server. Repel has no server.</p>
+<h2>The phone diary</h2>
+<p>Repel keeps a short diary on your phone so you can report a problem. It holds the time, which app was in front, the kind of decision Repel made, and, for websites, only the site name (for example <code>example.com</code>), never the full address or page. It holds no message text and no page text. It keeps seven days, up to about 5 MB. If Repel crashes, the diary notes the error type and a few code locations.</p>
+<p>The "Something's wrong" button in the Repel protection notification adds a flag, and an optional note you type, to the diary. It does not send anything. Repel has no share or upload button for the diary. To remove it, use <strong>Settings, Advanced, Clear diary</strong>, or uninstall Repel.</p>
+<h2>What stays only on your phone</h2>
+<p>Rules, limits, sessions, usage totals, plans, dreams, people, saved places, streaks, settings and backups you save are stored on your phone. Repel does not upload them. Backup files are not encrypted. Keep them somewhere private.</p>
+<h2>Your choices and deleting your data</h2>
+<ul>
+<li>You can turn off weather, calendar, notification and location permissions in Android Settings. Features that need them stop.</li>
+<li>You can skip the model download.</li>
+<li>You can clear the phone diary any time.</li>
+<li><strong>To delete everything, uninstall Repel.</strong> This removes all Repel data on your phone. If protection or strict mode is on, you need to leave it first, and its waits still apply. Backup files you saved elsewhere, and anything a provider above already received, are outside Repel's reach.</li>
+</ul>
+<h2>On iPhone</h2>
+<p>The iPhone app is built on Apple's Screen Time. It reads less than the Android app, and it has no assistant, no weather, no calendar and no diary.</p>
+<p><strong>What Repel can see.</strong></p>
+<ul>
+<li><strong>The apps and sites you pick.</strong> You choose them in Apple's own picker. Apple gives Repel a private token for each choice, not the app's name, so Repel can limit an app without learning which app it is.</li>
+<li><strong>Your usage.</strong> Repel's Stats page shows your Screen Time usage. Apple draws that page inside a locked-off part of Repel. Apple does not let that part save anything or send anything off your phone, and the rest of Repel can't read it.</li>
+<li><strong>The Safari extension (if you turn it on).</strong> When you allow it, the extension sees the address of each page you open in Safari. It does this to apply your limits and to block adult sites. It checks images on your phone, with a model that runs inside the extension. It keeps no history, and it sends nothing anywhere.</li>
+<li><strong>Your camera.</strong> Repel uses it only to scan the pairing code on your computer's screen. It keeps no photos.</li>
+<li><strong>Your local network.</strong> Repel uses it only to talk to your own paired computer.</li>
+</ul>
+<p><strong>What leaves your phone.</strong></p>
+<div class="t"><table>
+<tr><th>What</th><th>Where it goes</th><th>Why</th></tr>
+<tr><td data-l="What">Web pages you open in Repel's browser</td><td data-l="Where it goes">The sites you visit</td><td data-l="Why">A browser sends normal web requests. The sites you visit get your address, searches and cookies, as in any browser. Their own policies apply.</td></tr>
+<tr><td data-l="What">Searches you type in Repel's browser</td><td data-l="Where it goes">DuckDuckGo (duckduckgo.com)</td><td data-l="Why">To show search results. DuckDuckGo's policy applies.</td></tr>
+<tr><td data-l="What">Social sites you open inside Repel</td><td data-l="Where it goes">Instagram, X, Reddit, YouTube or TikTok</td><td data-l="Why">Repel can open the web version of these services, with feeds removed. You are using that service's own website, and its policy applies. "Sign out / clear" removes what that site stored in Repel.</td></tr>
+</table></div>
+<p>Repel's lists of adult sites and filters come inside the app. Repel does not download them. It sends no crash reports, usage reports or analytics, and it has no account.</p>
+<p><strong>What stays on your phone.</strong> Rules, limits, plans, streaks, your buddy and your settings are kept on your phone, in storage shared only by Repel and its own extensions and widgets. Widgets and Live Activities show a short line, such as your next plan block, on your Home Screen and Lock Screen.</p>
+<p><strong>Laptop pairing</strong> works as described above: directly over your local Wi-Fi, encrypted, never through a Repel server.</p>
+<p><strong>Deleting your data.</strong> Delete the Repel app. That removes everything Repel stored on your phone. You can also turn off Repel's Screen Time access in Settings, Screen Time.</p>
+<h2>Children</h2>
+<p>Repel is for people aged 13 and older. It is not made for children under 13. Repel has no account and collects no personal information from anyone, of any age: what it keeps stays on the phone, as described above. If you believe a child under 13 is using Repel and you have a question, write to <a href="mailto:repeltesting@gmail.com.">repeltesting@gmail.com.</a></p>
+<h2>Changes</h2>
+<p>If this policy changes, the new date will appear at the top and the in-app link will open the new text.</p>
+<h2>Contact</h2>
+<p>Questions, or a request about your data: <a href="mailto:repeltesting@gmail.com">repeltesting@gmail.com</a></p>
+<p><a href="../">Back</a></p>
+</body>
+</html>

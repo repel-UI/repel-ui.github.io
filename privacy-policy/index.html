@@ -58,7 +58,7 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:600;op
 <li><strong>Your location (if you allow it).</strong> Repel uses it for weather and for place rules. Places stay on your phone. The weather part is explained in the table below.</li>
 <li><strong>Your location in the background (sideload builds only, if you allow it).</strong> Repel uses it for place rules and the Wi-Fi trigger, so a rule can start when you arrive somewhere. Places stay on your phone. Builds from Google Play will not ask for this in the Google Play version of Repel.</li>
 <li><strong>Which apps are installed.</strong> Repel reads the list of apps on your phone to show them and to block the ones you choose. The list never leaves your phone.</li>
-<li><strong>Your camera.</strong> Repel uses it only to scan the pairing code for your laptop. It keeps no photos.</li>
+<li><strong>Your camera.</strong> Repel uses it to scan the pairing code for your laptop. If you choose the Mirror pause, Repel also shows a live preview from the front camera. It stops the preview when you leave the pause. Repel does not record, save or send camera images.</li>
 <li><strong>Wi-Fi and Bluetooth names (if you use those triggers).</strong> They stay on your phone.</li>
 </ul>
 <h2>What leaves your phone</h2>
@@ -96,7 +96,7 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:600;op
 <li><strong>The apps and sites you pick.</strong> You choose them in Apple's own picker. Apple gives Repel a private token for each choice, not the app's name, so Repel can limit an app without learning which app it is.</li>
 <li><strong>Your usage.</strong> Repel's Stats page shows your Screen Time usage. Apple draws that page inside a locked-off part of Repel. Apple does not let that part save anything or send anything off your phone, and the rest of Repel can't read it.</li>
 <li><strong>The Safari extension (if you turn it on).</strong> When you allow it, the extension sees the address of each page you open in Safari. It does this to apply your limits and to block adult sites. It checks images on your phone, with a model that runs inside the extension. It keeps no history, and it sends nothing anywhere.</li>
-<li><strong>Your camera.</strong> Repel uses it only to scan the pairing code on your computer's screen. It keeps no photos.</li>
+<li><strong>Your camera.</strong> Repel uses it to scan the pairing code on your computer's screen. If you choose the Mirror pause, Repel also shows a live preview from the front camera. It stops the preview when you leave the pause. Repel does not record, save or send camera images. You can revoke camera access in iPhone Settings at any time.</li>
 <li><strong>Your local network.</strong> Repel uses it only to talk to your own paired computer.</li>
 </ul>
 <p><strong>What leaves your phone.</strong></p>
@@ -109,7 +109,7 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:600;op
 <p>Repel's lists of adult sites and filters come inside the app. Repel does not download them. It sends no crash reports, usage reports or analytics, and it has no account.</p>
 <p><strong>What stays on your phone.</strong> Rules, limits, plans, streaks, your buddy and your settings are kept on your phone, in storage shared only by Repel and its own extensions and widgets. Widgets and Live Activities show a short line, such as your next plan block, on your Home Screen and Lock Screen.</p>
 <p><strong>Laptop pairing</strong> works as described above: directly over your local Wi-Fi, encrypted, never through a Repel server.</p>
-<p><strong>Deleting your data.</strong> Delete the Repel app. That removes everything Repel stored on your phone. You can also turn off Repel's Screen Time access in Settings, Screen Time.</p>
+<p><strong>Deleting your data.</strong> Delete the Repel app to remove its local app storage. A paired computer may keep its own copy of synced data until you remove it there. Repel keeps pairing credentials and connection information in Apple's device-only Keychain; iOS may retain Keychain items after uninstalling an app. If Repel recognizes a prior pairing after reinstalling, contact support. You can turn off Repel's Screen Time access in Settings, Screen Time.</p>
 <h2>Children</h2>
 <p>Repel is for people aged 13 and older. It is not made for children under 13. Repel has no account and collects no personal information from anyone, of any age: what it keeps stays on the phone, as described above. If you believe a child under 13 is using Repel and you have a question, write to <a href="mailto:repeltesting@gmail.com.">repeltesting@gmail.com.</a></p>
 <h2>Changes</h2>

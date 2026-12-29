@@ -30,7 +30,7 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:600;op
 <body>
 <h1>Repel privacy policy</h1>
 <p><strong>Effective date:</strong> 16 December 2026</p>
-<p><strong>App:</strong> Repel, a self-control app. On Android it is a launcher (package <code>com.repel</code>). On iPhone it is the app <code>com.repel.ios</code>.</p>
+<p><strong>App:</strong> Repel, a self-control app. On Android it is a launcher (package <code>com.repel.launcher</code>). On iPhone it is the app <code>com.repel.ios</code>.</p>
 <p>The sections below, up to "On iPhone", describe the Android app. The iPhone app works differently and has its own section.</p>
 <p><strong>Contact:</strong> <a href="mailto:repeltesting@gmail.com">repeltesting@gmail.com</a></p>
 <p>This policy is for people testing Repel. It says what Repel reads, what stays on your phone, and what leaves it. It is not legal advice.</p>
@@ -64,7 +64,7 @@ td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:600;op
 <h2>What leaves your phone</h2>
 <div class="t"><table>
 <tr><th>What</th><th>Where it goes</th><th>Why</th></tr>
-<tr><td data-l="What">Your rounded location</td><td data-l="Where it goes">Open-Meteo (api.open-meteo.com)</td><td data-l="Why">To show the weather. Repel rounds the position to two decimals, about 1 km. Open-Meteo also sees your IP address.</td></tr>
+<tr><td data-l="What">Your rounded location</td><td data-l="Where it goes">Open-Meteo (api.open-meteo.com)</td><td data-l="Why">To show the weather, if you allow location access. Repel rounds the position to two decimals, about 1 km. Open-Meteo also sees your IP address. Open-Meteo may retain IP addresses and geographic coordinates in request logs for up to 90 days. Its <a href="https://open-meteo.com/en/terms">terms and privacy notice</a> apply.</td></tr>
 <tr><td data-l="What">The on-device model file (about 640 MB, optional)</td><td data-l="Where it goes">Downloaded from Hugging Face</td><td data-l="Why">To run Repel's assistant on your phone. Repel sends no prompts. It checks the file against a fixed SHA-256 fingerprint and refuses anything that does not match.</td></tr>
 <tr><td data-l="What">Filter lists</td><td data-l="Where it goes">Downloaded from GitHub (raw.githubusercontent.com), EasyList (easylist.to) and jsDelivr (cdn.jsdelivr.net)</td><td data-l="Why">To block ads, distracting parts of sites, and adult sites in Repel's browser. Repel sends nothing about you.</td></tr>
 <tr><td data-l="What">A service-status file</td><td data-l="Where it goes">Downloaded from <code><a href="https://repel-ui.github.io/messaging-status.json">https://repel-ui.github.io/messaging-status.json</a></code></td><td data-l="Why">To learn whether a messaging feature has been paused. See the note below.</td></tr>
